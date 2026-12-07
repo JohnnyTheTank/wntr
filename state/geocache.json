@@ -69,6 +69,17 @@
 },
 "nom:mexico november": null,
 "nom:morrison, colorado. the poster state": null,
+"nom:norway's": {
+"cc": "US",
+"continent": "NA",
+"country": "United States",
+"gid": null,
+"lat": 33.4521,
+"lon": -81.1258,
+"place": "Norway, Orangeburg County, South Carolina, 29113, United States",
+"precision": "approximate; OpenStreetMap Nominatim lookup of 'Norway's'; not an object position",
+"tz": null
+},
 "nom:portugal": null,
 "nom:real life": null,
 "nom:romania": null,
