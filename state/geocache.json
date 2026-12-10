@@ -85,6 +85,17 @@
 "nom:real life": null,
 "nom:romania": null,
 "nom:sahiwal’s": null,
+"nom:scottish": {
+"cc": "GB",
+"continent": "EU",
+"country": "United Kingdom",
+"gid": null,
+"lat": 55.5833,
+"lon": -2.8333,
+"place": "Scottish Borders, Alba / Scotland, United Kingdom",
+"precision": "approximate; OpenStreetMap Nominatim lookup of 'Scottish'; not an object position",
+"tz": null
+},
 "nom:solar system": null,
 "nom:south america": null,
 "nom:uelp, netherlands": null,
